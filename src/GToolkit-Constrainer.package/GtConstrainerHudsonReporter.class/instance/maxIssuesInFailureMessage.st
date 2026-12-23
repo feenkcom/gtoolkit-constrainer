@@ -1,0 +1,3 @@
+printing
+maxIssuesInFailureMessage
+	^ 10
